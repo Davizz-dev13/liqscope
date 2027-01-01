@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T02:10:02+00:00",
+  "generated_at": "2027-01-01T03:00:53+00:00",
   "source": "Coinalyze API v1 (agregado de todos los exchanges por moneda)",
-  "daily_fetched_at_ts": 1798769172,
+  "daily_fetched_at_ts": 1798772222,
   "failed": [],
   "coins": [
     {
