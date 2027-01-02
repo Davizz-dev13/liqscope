@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:18:05+00:00",
+  "generated_at": "2027-01-02T11:27:05+00:00",
   "source": "Coinalyze API v1 (agregado de todos los exchanges por moneda)",
   "daily_fetched_at_ts": 1798887305,
   "failed": [],
@@ -7,7 +7,7 @@
     {
       "coin": "BTC",
       "symbols": 23,
-      "hourly_points": 4161,
+      "hourly_points": 4162,
       "daily_points": 2495
     },
     {
